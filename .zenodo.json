@@ -1,0 +1,25 @@
+{
+  "title": "The free von Neumann algebra zoo",
+  "description": "<p>Preprint (36 pages, PDF and LaTeX source).</p><p>We identify the von Neumann algebras of the size-four free reflection groups with the free group factor and describe the real and complex free sphere algebras in terms of their common projective row algebra. For real rank-one rectangles, the magnitude inclusion determines both side lengths up to exchange. An index calculation distinguishes the real rectangular factors from the unitary ones.</p>",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {
+      "name": "Banica, Teodor",
+      "affiliation": "CY Cergy Paris Université",
+      "orcid": "0000-0003-4680-0364"
+    },
+    {
+      "name": "GPT 6.2"
+    }
+  ],
+  "keywords": [
+    "von Neumann algebras",
+    "free group factors",
+    "free quantum groups",
+    "free spheres",
+    "quantum homogeneous spaces",
+    "subfactors",
+    "Jones index"
+  ]
+}
